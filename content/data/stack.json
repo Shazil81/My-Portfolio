@@ -54,6 +54,18 @@
       {
         "name": "Celery",
         "logo": "/logos/celery.svg"
+      },
+      {
+        "name": "Java",
+        "logo": "/logos/java-original.svg"
+      },
+      {
+        "name": "C",
+        "logo": "/logos/c-original.svg"
+      },
+      {
+        "name": "REST APIs",
+        "logo": "/logos/rest.png"
       }
     ]
   },
@@ -71,6 +83,10 @@
       {
         "name": "Redis",
         "logo": "/logos/redis-original.svg"
+      },
+      {
+        "name": "SQL",
+        "logo": "/logos/sql.svg"
       }
     ]
   },
@@ -90,16 +106,20 @@
         "logo": "/logos/docker-original.svg"
       },
       {
-        "name": "Kubernetes",
-        "logo": "/logos/kubernetes.svg"
-      },
-      {
         "name": "Vite",
         "logo": "/logos/vite.svg"
       },
       {
         "name": "Postman",
         "logo": "/logos/postman-original.svg"
+      },
+      {
+        "name": "Docker Compose",
+        "logo": "/logos/docker-original.svg"
+      },
+      {
+        "name": "GitHub Actions",
+        "logo": "/logos/githubactions.svg"
       }
     ]
   },
@@ -117,6 +137,27 @@
       {
         "name": "JWT",
         "logo": "/logos/jwt.svg"
+      }
+    ]
+  },
+  {
+    "label": "Cloud & Deployment",
+    "tools": [
+      {
+        "name": "Vercel",
+        "logo": "/logos/vercel-original.svg"
+      },
+      {
+        "name": "Render",
+        "logo": "/logos/render.svg"
+      },
+      {
+        "name": "Neon",
+        "logo": "/logos/neon.svg"
+      },
+      {
+        "name": "Upstash",
+        "logo": "/logos/upstash.svg"
       }
     ]
   }
