@@ -56,14 +56,6 @@
         "logo": "/logos/celery.svg"
       },
       {
-        "name": "Java",
-        "logo": "/logos/java-original.svg"
-      },
-      {
-        "name": "C",
-        "logo": "/logos/c-original.svg"
-      },
-      {
         "name": "REST APIs",
         "logo": "/logos/rest.png"
       }
@@ -83,10 +75,6 @@
       {
         "name": "Redis",
         "logo": "/logos/redis-original.svg"
-      },
-      {
-        "name": "SQL",
-        "logo": "/logos/sql.svg"
       }
     ]
   },
